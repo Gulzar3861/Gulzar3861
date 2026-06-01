@@ -1,6 +1,6 @@
 <h1  align="center" href="h#"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&duration=2000&pause=3000&color=F7F7F7&width=435&lines=Hello+there+%2C+I'm+Gulzar!;Hola%2C+soy+Gulzar!;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81%E3%82%B0%E3%83%AB%E3%82%B6%E3%83%BC%E3%83%AB%E3%81%A7%E3%81%99%EF%BC%81;Hello+there+%2C+I'm+Gulzar!;+Bonjour%2C+je+suis+Gulzar+!;Cze%C5%9B%C4%87%2C+jestem+Gulzar!;%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%93%D1%83%D0%BB%D1%8C%D0%B7%D0%B0%D1%80!;Hello+there+%2C+I'm+Gulzar!;+Ol%C3%A1%2C+eu+sou+Gulzar!" alt="Typing SVG" /></h1>
 
-## 💻 -About Me*
+## 💻 *About Me*
 - 🎓 Software Developer from India
 - 💻 Passionate about Full Stack Development, AI & Scalable Applications
 - 🚀 Building modern web apps using React, Next.js, Node.js & .NET
