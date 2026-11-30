@@ -22,7 +22,6 @@
 <p align="left">
 <a href="https://twitter.com/skgulzar9998" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="skgulzar9998" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/shaikh gulzar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shaikh gulzar" height="30" width="40" /></a>
-<a href="https://fb.com/گلزار شیخ" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="گلزار شیخ" height="30" width="40" /></a>
 <a href="https://instagram.com/gulzar_shaikh_98" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="gulzar_shaikh_98" height="30" width="40" /></a>
 </p>
 
